@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Motodelco Lubricants - premium engine oils, gear oils, coolants and hydraulic steering fluids." />
+  <link rel="canonical" href="https://www.motodelco.com/" />
   <title>Motodelco Lubricants</title>
   <link rel="stylesheet" href="style.css"/>
 </head>
@@ -75,21 +77,40 @@
 
   <section id="contact" class="contact container">
   <h2>Contact Us</h2>
-  <form>
-    <input type="text" placeholder="Your Name" required />
-    <input type="email" placeholder="Your Email" required />
-    <textarea rows="5" placeholder="Your Message"></textarea>
-    <button type="submit">Send Message</button>
+  <form id="contact-form" action="https://wa.me/917356188100" method="get" target="_blank">
+    <input id="contact-name" type="text" name="name" placeholder="Your Name" required />
+    <input id="contact-email" type="email" name="email" placeholder="Your Email" required />
+    <textarea id="contact-message" name="text" rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send on WhatsApp</button>
   </form>
   <div class="contact-details">
     <p><strong>Address:</strong> 📍 Mathew Brothers Arcade, Chakkorathukulam Nadakkavu, Kozhikode, Kerala, India</p>
-    <p><strong>Phone:</strong> <a href="tel:+91917356188100">+91 73561 88100</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+917356188100">+91 73561 88100</a></p>
     <p><strong>WhatsApp:</strong> <a href="https://wa.me/917356188100" target="_blank">Chat on WhatsApp</a></p>
   </div>
 </section>
 
   <footer>
-    <p>&copy; 2025 Motodelco Lubricants. All rights reserved.</p>
+    <p>&copy; 2026 Motodelco Lubricants. All rights reserved.</p>
   </footer>
+  <script>
+    const contactForm = document.getElementById('contact-form');
+    const contactName = document.getElementById('contact-name');
+    const contactEmail = document.getElementById('contact-email');
+    const contactMessage = document.getElementById('contact-message');
+
+    contactForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = contactName.value.trim();
+      const email = contactEmail.value.trim();
+      const message = contactMessage.value.trim();
+      const payload = 'Name: ' + name + '\nEmail: ' + email + '\nMessage: ' + message;
+      window.open(
+        'https://wa.me/917356188100?text=' + encodeURIComponent(payload),
+        '_blank',
+        'noopener'
+      );
+    });
+  </script>
 </body>
 </html>

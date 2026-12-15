@@ -89,4 +89,118 @@ h2 {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit,
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card h3 {
+  padding: 18px 18px 8px;
+  color: #222;
+}
+
+.product-card p {
+  padding: 0 18px 18px;
+}
+
+.contact form {
+  max-width: 680px;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #111;
+  outline: 2px solid rgba(17, 17, 17, 0.12);
+}
+
+.contact button {
+  width: fit-content;
+  border: 0;
+  border-radius: 6px;
+  background: #111;
+  color: #fff;
+  padding: 12px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-details p {
+  margin-bottom: 8px;
+}
+
+.contact-details a {
+  color: #111;
+  font-weight: bold;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+@media (max-width: 700px) {
+  header .container {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav,
+  nav ul {
+    width: 100%;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  .hero {
+    padding: 80px 0;
+  }
+
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .about,
+  .services,
+  .products,
+  .contact {
+    padding: 40px 0;
+  }
+}
