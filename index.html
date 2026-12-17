@@ -20,6 +20,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#products">Products</a></li>
+          <li><a href="#gallery">Gallery</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -50,44 +51,160 @@
   <section id="products" class="products">
     <div class="container">
       <h2>Our Products</h2>
-      <p class="section-lead">Lubricants and fluids for cars, bikes and commercial vehicles.</p>
+      <p class="section-lead">Engine oils, fluids, coolants and grease for bikes, cars and commercial vehicles.</p>
+      <img class="range-banner" src="images/range-banner.jpg" alt="The Motodelco Lubricants product range">
+      <div class="product-filters" role="tablist">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="bike">Bike & Scooter</button>
+        <button type="button" class="filter-btn" data-filter="car">Car</button>
+        <button type="button" class="filter-btn" data-filter="commercial">Commercial & Bulk</button>
+        <button type="button" class="filter-btn" data-filter="brake">Brake & Steering</button>
+        <button type="button" class="filter-btn" data-filter="coolant">Coolants</button>
+        <button type="button" class="filter-btn" data-filter="gear">Gear Oil & Grease</button>
+      </div>
       <div class="product-grid">
-        <article class="product-card">
-          <div class="product-media"><img src="engine-oil.jpg.jpeg" alt="Motodelco Engine Oil" loading="lazy"></div>
+        <article class="product-card" data-cat="bike">
+          <div class="product-media"><img src="images/welco.jpg" alt="Motodelco Welco 4T 20W50 SM" loading="lazy"></div>
           <div class="product-body">
-            <h3>Engine Oil</h3>
-            <p>High-performance engine oils designed for efficiency and protection.</p>
-            <ul class="product-tags"><li>20W50</li><li>5W30</li><li>15W40 CH4</li></ul>
-            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Engine%20Oil." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            <h3>Welco 4T 20W50 SM</h3>
+            <p>4-stroke motorcycle engine oil with a semi-synthetic formula for everyday bikes.</p>
+            <ul class="product-tags"><li>20W50</li><li>API SM</li><li>Semi synthetic</li><li>1.2 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Welco%204T%2020W50%20SM." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           </div>
         </article>
-        <article class="product-card">
-          <div class="product-media"><img src="gear-oil.jpg.jpeg" alt="Motodelco Gear Oil" loading="lazy"></div>
+        <article class="product-card" data-cat="bike">
+          <div class="product-media"><img src="images/delco.jpg" alt="Motodelco Delco 4T 20W40 SN" loading="lazy"></div>
           <div class="product-body">
-            <h3>Gear Oil</h3>
-            <p>Superior gear lubrication for smoother transmission and longevity.</p>
-            <ul class="product-tags"><li>80W-90</li><li>3 L</li></ul>
-            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Gear%20Oil." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            <h3>Delco 4T 20W40 SN</h3>
+            <p>BS6-ready 4-stroke engine oil for smoother rides and strong wear protection.</p>
+            <ul class="product-tags"><li>20W40</li><li>API SN</li><li>BS6</li><li>1 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Delco%204T%2020W40%20SN." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           </div>
         </article>
-        <article class="product-card">
-          <div class="product-media"><img src="coolant.jpg.png" alt="Motodelco Radiator Coolant" loading="lazy"></div>
+        <article class="product-card" data-cat="bike">
+          <div class="product-media"><img src="images/amcol.jpg" alt="Motodelco Amcol 4T 10W30 SN" loading="lazy"></div>
           <div class="product-body">
-            <h3>Coolant</h3>
-            <p>Advanced coolant technology to manage temperature and corrosion.</p>
-            <ul class="product-tags"><li>Heavy duty</li><li>3 colours</li></ul>
-            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Coolant." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            <h3>Amcol 4T 10W30 SN</h3>
+            <p>Semi-synthetic 4-stroke oil for scooters and commuter bikes.</p>
+            <ul class="product-tags"><li>10W30</li><li>API SN</li><li>Semi synthetic</li><li>800 ml</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Amcol%204T%2010W30%20SN." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           </div>
         </article>
-        <article class="product-card">
+        <article class="product-card" data-cat="bike">
+          <div class="product-media"><img src="images/scopro.jpg" alt="Motodelco Scopro 4T 5W30 SN" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Scopro 4T 5W30 SN</h3>
+            <p>Made for BS6 gearless scooters: easy starts and clean running.</p>
+            <ul class="product-tags"><li>5W30</li><li>API SN</li><li>BS6 scooters</li><li>600 ml</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Scopro%204T%205W30%20SN." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="bike">
+          <div class="product-media"><img src="images/stunt.jpg" alt="Motodelco Stunt Front Fork Oil" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Stunt Front Fork Oil</h3>
+            <p>Semi-synthetic, high-power fork fluid for smooth and controlled suspension.</p>
+            <ul class="product-tags"><li>Fork oil</li><li>Semi synthetic</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Stunt%20Front%20Fork%20Oil." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="car">
+          <div class="product-media"><img src="images/arrow.jpg" alt="Motodelco Arrow 5W30 SN/CF" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Arrow 5W30 SN/CF</h3>
+            <p>Semi-synthetic, high-performance engine oil for petrol and diesel cars.</p>
+            <ul class="product-tags"><li>5W30</li><li>SN/CF</li><li>BS6</li><li>1 L · 3.5 L · 5 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Arrow%205W30%20SN/CF." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="commercial">
+          <div class="product-media"><img src="images/heavy.jpg" alt="Motodelco Heavy 15W40 CH4" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Heavy 15W40 CH4</h3>
+            <p>Diesel engine oil for trucks and BS6 commercial vehicles, with extended drain intervals.</p>
+            <ul class="product-tags"><li>15W40</li><li>CH4</li><li>BS6 diesel</li><li>1 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Heavy%2015W40%20CH4." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="commercial">
+          <div class="product-media"><img src="images/bulk-drum.jpg" alt="Motodelco Bulk & Fleet Packs" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Bulk & Fleet Packs</h3>
+            <p>5W30 engine oil in bulk for workshops, fleets and dealers.</p>
+            <ul class="product-tags"><li>50 L</li><li>210 L drum</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Bulk%20%26%20Fleet%20Packs." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="brake">
+          <div class="product-media"><img src="images/brake-fluid.jpg" alt="Motodelco Brake Fluid DOT 4 / DOT 5.1" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Brake Fluid DOT 4 / DOT 5.1</h3>
+            <p>High-boiling-point brake fluid for reliable braking in bikes and cars.</p>
+            <ul class="product-tags"><li>DOT 4</li><li>DOT 5.1</li><li>250 ml</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Brake%20Fluid%20DOT%204%20/%20DOT%205.1." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="brake">
           <div class="product-media"><img src="steering-oil.jpg.jpeg" alt="Motodelco Power Steering Fluid" loading="lazy"></div>
           <div class="product-body">
-            <h3>Steering Oil</h3>
-            <p>Hydraulic steering fluid ensuring smooth and responsive control.</p>
+            <h3>Power Steering Fluid</h3>
+            <p>Hydraulic steering fluid for smooth and responsive control.</p>
             <ul class="product-tags"><li>Power steering</li><li>1 L</li></ul>
-            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Steering%20Oil." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Power%20Steering%20Fluid." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           </div>
         </article>
+        <article class="product-card" data-cat="coolant">
+          <div class="product-media"><img src="images/ultra-coolant.jpg" alt="Motodelco Ultra Coolant Anti-Freeze" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Ultra Coolant Anti-Freeze</h3>
+            <p>Water-based coolant with Organic Acid Technology for cars, bikes, SUVs and heavy vehicles.</p>
+            <ul class="product-tags"><li>OAT</li><li>Anti-freeze</li><li>Red</li><li>500 ml</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Ultra%20Coolant%20Anti-Freeze." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="coolant">
+          <div class="product-media"><img src="images/radiator-coolant.jpg" alt="Motodelco Heavy Duty Radiator Coolant" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Heavy Duty Radiator Coolant</h3>
+            <p>Ready-to-use ethylene glycol coolant that protects against rust, scale and overheating.</p>
+            <ul class="product-tags"><li>Ready to use</li><li>BS6</li><li>Blue · Green · Red</li><li>1 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Heavy%20Duty%20Radiator%20Coolant." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="gear">
+          <div class="product-media"><img src="gear-oil.jpg.jpeg" alt="Motodelco Gear Oil 80W-90" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Gear Oil 80W-90</h3>
+            <p>Superior gear lubrication for smoother transmission and longer life.</p>
+            <ul class="product-tags"><li>80W-90</li><li>3 L</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Gear%20Oil%2080W-90." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+        <article class="product-card" data-cat="gear">
+          <div class="product-media"><img src="images/grease.jpg" alt="Motodelco Multipurpose Grease AP3" loading="lazy"></div>
+          <div class="product-body">
+            <h3>Multipurpose Grease AP3</h3>
+            <p>Semi-synthetic, high-performance grease that protects bearings.</p>
+            <ul class="product-tags"><li>AP3</li><li>Semi synthetic</li><li>1 kg · 5 kg</li></ul>
+            <a class="product-cta" href="https://wa.me/917356188100?text=Hi%20Motodelco%2C%20I%27d%20like%20a%20quote%20for%20Multipurpose%20Grease%20AP3." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <a href="images/team.jpg" target="_blank"><img src="images/team.jpg" alt="The Motodelco team and delivery fleet" loading="lazy"></a>
+        <a href="images/welco-delco.jpg" target="_blank"><img src="images/welco-delco.jpg" alt="Delco and Welco 4-stroke engine oils" loading="lazy"></a>
+        <a href="images/arrow-5w30-range.jpg" target="_blank"><img src="images/arrow-5w30-range.jpg" alt="Arrow 5W30 in 1 L and 5 L" loading="lazy"></a>
+        <a href="images/powering-every-journey.jpg" target="_blank"><img src="images/powering-every-journey.jpg" alt="Powering every journey" loading="lazy"></a>
+        <a href="images/heavy-duty-radiator-coolant.jpg" target="_blank"><img src="images/heavy-duty-radiator-coolant.jpg" alt="Heavy Duty Radiator Coolant" loading="lazy"></a>
+        <a href="images/ultra-coolant-poster.jpg" target="_blank"><img src="images/ultra-coolant-poster.jpg" alt="Ultra Coolant Anti-Freeze" loading="lazy"></a>
+        <a href="images/advanced-cooling.jpg" target="_blank"><img src="images/advanced-cooling.jpg" alt="Advanced engine cooling" loading="lazy"></a>
+        <a href="images/kerala-piravi.jpg" target="_blank"><img src="images/kerala-piravi.jpg" alt="Kerala Piravi greetings from Motodelco" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -111,6 +228,16 @@
     <p>&copy; 2026 Motodelco Lubricants. All rights reserved.</p>
   </footer>
   <script>
+    document.querySelectorAll('.filter-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.toggle('active', b === btn); });
+        document.querySelectorAll('.product-card').forEach(function (card) {
+          card.hidden = !(f === 'all' || card.dataset.cat === f);
+        });
+      });
+    });
+
     const contactForm = document.getElementById('contact-form');
     const contactName = document.getElementById('contact-name');
     const contactEmail = document.getElementById('contact-email');
