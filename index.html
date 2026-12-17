@@ -7,8 +7,15 @@
   <link rel="canonical" href="https://www.motodelco.com/" />
   <title>Motodelco Lubricants</title>
   <link rel="stylesheet" href="style.css"/>
+  <script>
+    try { if (sessionStorage.getItem('splashSeen')) document.documentElement.classList.add('no-splash'); } catch (e) {}
+  </script>
 </head>
 <body>
+  <div id="splash" aria-hidden="true">
+    <div class="splash-ring"></div>
+    <img src="logo.png" alt="" class="splash-logo">
+  </div>
   <header>
     <div class="container">
       <div class="logo-group">
@@ -228,6 +235,13 @@
     <p>&copy; 2026 Motodelco Lubricants. All rights reserved.</p>
   </footer>
   <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      if (!splash) return;
+      try { sessionStorage.setItem('splashSeen', '1'); } catch (e) {}
+      setTimeout(function () { splash.remove(); }, 2600);
+    })();
+
     document.querySelectorAll('.filter-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var f = btn.dataset.filter;
