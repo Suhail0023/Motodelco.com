@@ -87,16 +87,23 @@ h2 {
   background-color: #f9f9f9;
 }
 
+.section-lead {
+  margin: -8px 0 28px;
+  color: #555;
+}
+
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
 
 .product-card {
+  display: flex;
+  flex-direction: column;
   background: #fff;
   border: 1px solid #e5e5e5;
-  border-radius: 8px;
+  border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -104,23 +111,110 @@ h2 {
 
 .product-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
 }
 
-.product-card img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
+.product-media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #f2f2f2;
+  overflow: hidden;
+}
+
+.product-media img {
+  position: absolute;
+  inset: 12px;
+  width: calc(100% - 24px);
+  height: calc(100% - 24px);
+  object-fit: contain;
   display: block;
 }
 
-.product-card h3 {
-  padding: 18px 18px 8px;
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+  border-top: 4px solid #c8102e;
+}
+
+.product-body h3 {
+  margin-bottom: 6px;
   color: #222;
 }
 
-.product-card p {
-  padding: 0 18px 18px;
+.product-body p {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+.product-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.product-tags li {
+  font-size: 0.8em;
+  font-weight: bold;
+  background: #f1f1f1;
+  border-radius: 999px;
+  padding: 3px 10px;
+  color: #333;
+}
+
+.product-cta {
+  margin-top: auto;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9em;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.product-cta:hover {
+  background: #c8102e;
+}
+
+@media (max-width: 960px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    gap: 14px;
+  }
+
+  .product-body {
+    padding: 12px;
+  }
+
+  .product-body h3 {
+    font-size: 1em;
+  }
+
+  .product-body p {
+    font-size: 0.85em;
+  }
+
+  .product-cta {
+    font-size: 0.8em;
+    padding: 9px 8px;
+  }
+}
+
+@media (max-width: 330px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact form {
